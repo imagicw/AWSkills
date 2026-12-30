@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "awskills",
+  "owner": {
+    "name": "imagicw"
+  },
+  "metadata": {
+    "description": "Curated Agent Skills collection compatible with Agent Skills CLI (skills.sh), Antigravity, Claude Code, Cursor, and Codex."
+  },
+  "plugins": [
+    {
+      "name": "unslop-dashboard-ui",
+      "description": "Design, audit, and unslop SaaS dashboards, admin panels, and web app workbenches into restrained, high-craft UI with browser visual verification.",
+      "version": "1.0.0",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/unslop-dashboard-ui"
+      ]
+    }
+  ]
+}
