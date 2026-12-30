@@ -17,6 +17,16 @@
       "skills": [
         "./skills/unslop-dashboard-ui"
       ]
+    },
+    {
+      "name": "unslop-ui-details",
+      "description": "Build, polish, and audit high-craft web UI components with optically calibrated surfaces, concentric radii, ergonomic 44px hit areas, and modern native CSS with progressive enhancement.",
+      "version": "1.0.0",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/unslop-ui-details"
+      ]
     }
   ]
 }
